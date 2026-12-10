@@ -21,7 +21,7 @@ every target, wasm included.
 nabi add optimize
 ```
 
-Needs Nabi 0.1 or later. Depends on `linalg` and `autodiff`.
+Needs Nabi 0.2 or later. Depends on `linalg` and `autodiff`.
 
 ## Usage
 
